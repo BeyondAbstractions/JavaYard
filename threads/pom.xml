@@ -52,7 +52,7 @@
           <configuration>
             <archive>
               <manifest>
-                <mainClass>com.example.App</mainClass>
+                <mainClass>com.example.DeadLock</mainClass>
               </manifest>
             </archive>
           </configuration>
