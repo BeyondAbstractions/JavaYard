@@ -52,7 +52,7 @@
           <configuration>
             <archive>
               <manifest>
-                <mainClass>com.example.DeadLock</mainClass>
+                <mainClass>com.example.WaitCurrentThread</mainClass>
               </manifest>
             </archive>
           </configuration>
